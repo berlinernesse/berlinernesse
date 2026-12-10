@@ -73,13 +73,13 @@ An award-winning collaborative project developed during the NASA Space Apps Chal
 
 🏅 First Runner-Up — Art & Technology
 
-### Interactive Toastmasters Applications
+### [Interactive Toastmasters Applications](https://github.com/berlinernesse/tm-stories-we-carry)
 
 A collection of interactive web applications designed to enhance audience participation during Toastmasters meetings, featuring randomized speaking prompts, dynamic timers, live event tracking, animations, and remote administration.
 
 **Technologies:** JavaScript, React, Supabase, Vercel
 
-### GridStart
+### [GridStart](https://github.com/K-tm-Z/Group_7_Project/tree/main/Application)
 
 A collaborative cloud-based motorsport application featuring session management, circuit data, API integration, and containerized development.
 
