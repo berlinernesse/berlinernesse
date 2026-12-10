@@ -1,37 +1,112 @@
-# Hi, I'm Ernesse 👋
+# Hi, I'm Ernesse! 👋
 
-I'm a Software Engineering Technology student at Centennial College with an interest in web development, frontend design, and building practical applications that are user-friendly and visually polished.
+I'm a final-semester Software Engineering Technology student at Centennial College, based in Toronto, Canada.
 
-## About Me
-- 🎓 Software Engineering Technology student
-- 💻 Interested in frontend and full-stack development
-- 🌱 Currently building projects with JavaScript, React, Angular, Java, Spring Boot, C#, and MySQL
-- 🎨 I enjoy creating projects that are both functional and aesthetically clean
+I enjoy building applications that combine thoughtful design, practical functionality, and reliable software architecture. My experience spans full-stack development, cloud computing, data analytics, machine learning, and software quality assurance.
 
-## Tech Stack
-- **Languages:** Java, JavaScript, TypeScript, C#, SQL
-- **Frontend:** React, Angular, HTML, CSS, Thymeleaf
-- **Backend:** Spring Boot, Node.js
-- **Database:** MySQL, MongoDB
-- **Tools:** Git, GitHub, VS Code, IntelliJ, Render, Postman
+I’m particularly interested in creating technology that solves real-world problems while delivering intuitive and visually engaging user experiences.
 
-## Featured Projects
+## ✨ About Me
+
+- 🎓 Completing my Advanced Diploma in Software Engineering Technology
+- 💻 Passionate about full-stack development and software engineering
+- ☁️ Experienced with cloud-based applications and infrastructure
+- 📊 Interested in data analytics, machine learning, and AI integration
+- 🔐 Exploring cybersecurity and software quality assurance
+- 🎨 A creative at heart who enjoys combining technology with design
+- 🎤 Toastmasters member and advocate for continuous learning
+- 📍 Based in Toronto, Canada
+
+## 🛠️ Tech Stack
+
+**Programming Languages**
+
+Java • JavaScript • TypeScript • Python • C# • SQL • Kotlin
+
+**Frontend Development**
+
+React • Next.js • Angular • HTML5 • CSS3 • Tailwind CSS • Bootstrap • Thymeleaf
+
+**Backend Development**
+
+Node.js • Express.js • Spring Boot • REST APIs • GraphQL • Socket.IO • ASP.NET Core
+
+**Databases**
+
+MySQL • PostgreSQL • MongoDB • SQL Server • DynamoDB • Supabase
+
+**Cloud & DevOps**
+
+AWS • Microsoft Azure • Docker • Git • GitHub • Vercel • Render
+
+**Data Analytics & Machine Learning**
+
+Pandas • NumPy • Scikit-learn • TensorFlow • Matplotlib • Seaborn • Power BI
+
+**AI & Emerging Technologies**
+
+LLM Integration • Prompt Engineering • Structured Data Extraction • JSON Schema Validation
+
+**Development & Testing Tools**
+
+VS Code • Visual Studio • IntelliJ IDEA • Android Studio • Postman • Jupyter Notebook
+
+## 🚀 Featured Projects
+
+### HolaThere — Capstone Project
+
+A full-stack social communication platform featuring real-time messaging, friendship management, user presence tracking, and configurable message retention.
+
+**Technologies:** Next.js, TypeScript, SQL, Socket.IO
+
+### Toronto Auto Theft Analysis
+
+A data analytics and machine learning project exploring motor vehicle theft patterns across Toronto, including temporal trends, geographic distributions, data visualization, and predictive modelling.
+
+**Technologies:** Python, Pandas, Scikit-learn, React, Chart.js
+
+### Footprint Atlas — NASA Space Apps Challenge 2026
+
+An award-winning collaborative project developed during the NASA Space Apps Challenge, combining technology, creativity, and data-driven storytelling.
+
+🏆 Grand Winner — Most Inspirational
+
+🏅 First Runner-Up — Art & Technology
+
+### Interactive Toastmasters Applications
+
+A collection of interactive web applications designed to enhance audience participation during Toastmasters meetings, featuring randomized speaking prompts, dynamic timers, live event tracking, animations, and remote administration.
+
+**Technologies:** JavaScript, React, Supabase, Vercel
+
+### GridStart
+
+A collaborative cloud-based motorsport application featuring session management, circuit data, API integration, and containerized development.
+
+**Technologies:** Next.js, C#, Docker, AWS, DynamoDB
+
 ### [Cruise Booking Application](https://github.com/berlinernesse/springboot-cruise-booking)
-A Spring Boot and Thymeleaf web application for booking cruises, with MySQL integration and form-based user interactions.
 
-### [Password Generator](https://github.com/berlinernesse/password-generator)
-A JavaScript project that generates secure passwords with customizable options.
+A full-stack cruise reservation application with database integration and form-based booking functionality.
 
-### Calculator
-A C# calculator application that performs arithmetic operations with a simple desktop interface.
+**Technologies:** Java, Spring Boot, Thymeleaf, MySQL
 
-### Angular Tic Tac Toe
-A Tic Tac Toe game built with Angular using reusable components and clear game state updates.
+## 🌱 Currently Exploring
 
-## Currently Working On
-- Improving my GitHub portfolio
-- Building more polished full-stack projects
-- Strengthening my frontend and backend integration skills
+- Cloud-native application development
+- Artificial intelligence and LLM-powered applications
+- Cybersecurity and security operations
+- Automated software testing
+- Predictive analytics and machine learning
+- Creative and interactive web experiences
 
-## Connect With Me
-- LinkedIn: [[My LinkedIn URL]](https://www.linkedin.com/in/ernesse-berlin/)
+## 🤝 Let's Connect
+
+I'm open to collaborating on meaningful projects and exploring early-career opportunities in software development, quality assurance, data analytics, and technology.
+
+- [LinkedIn](https://www.linkedin.com/in/ernesse-berlin/)
+- [GitHub](https://github.com/berlinernesse)
+
+---
+
+*Curiosity drives my learning. Creativity shapes what I build.*
