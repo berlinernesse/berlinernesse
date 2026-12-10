@@ -53,19 +53,19 @@ VS Code • Visual Studio • IntelliJ IDEA • Android Studio • Postman • J
 
 ## 🚀 Featured Projects
 
-### HolaThere — Capstone Project
+### [HolaThere — Capstone Project](https://github.com/GROUP4-F26-COMP313/COMP313-Capstone-Project)
 
 A full-stack social communication platform featuring real-time messaging, friendship management, user presence tracking, and configurable message retention.
 
 **Technologies:** Next.js, TypeScript, SQL, Socket.IO
 
-### Toronto Auto Theft Analysis
+### [Toronto Auto Theft Analysis](https://github.com/berlinernesse/toronto-auto-theft-analysis)
 
 A data analytics and machine learning project exploring motor vehicle theft patterns across Toronto, including temporal trends, geographic distributions, data visualization, and predictive modelling.
 
 **Technologies:** Python, Pandas, Scikit-learn, React, Chart.js
 
-### Footprint Atlas — NASA Space Apps Challenge 2026
+### [Footprint Atlas — NASA Space Apps Challenge 2026](https://nasa-space-hacks-2026.vercel.app/)
 
 An award-winning collaborative project developed during the NASA Space Apps Challenge, combining technology, creativity, and data-driven storytelling.
 
