@@ -1,4 +1,4 @@
-# Hi, I'm Ernesse! 👋
+# Hi, I'm Ernesse! 👋 But you can call me, Nessy. 
 
 I'm a final-semester Software Engineering Technology student at Centennial College, based in Toronto, Canada.
 
